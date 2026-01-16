@@ -1,0 +1,12 @@
+﻿<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>BPT Elspeet Zello</title>
+  <!-- Direct redirect naar Zello-app -->
+  <meta http-equiv="refresh" content="0; url=zello://channel/BPT%20Elspeet">
+</head>
+<body>
+  <p>Als de app niet automatisch opent, <a href="https://zello.com/channels/k/fJ8Xw" target="_blank">klik hier</a> om het kanaal te openen.</p>
+</body>
+</html>
